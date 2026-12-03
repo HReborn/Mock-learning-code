@@ -5,6 +5,13 @@
 // custom components at https://material.angular.dev/guide/theming
 @use '@angular/material' as mat;
 
+// Defining my own custom variables in css
+:root {
+	--reborn-custom-purple-color: purple;
+	--reborn-custom-white-color: white;
+}
+
+
 html {
   height: 100%;
   @include mat.theme(
