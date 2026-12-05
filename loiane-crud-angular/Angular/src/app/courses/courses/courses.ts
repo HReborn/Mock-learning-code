@@ -4,6 +4,7 @@ import {MatCardModule} from '@angular/material/card';
 import {MatToolbarModule} from '@angular/material/toolbar';
 import { CoursesService } from '../services/courses-service';
 import { Course } from '../model/course';
+import { Observable } from 'rxjs';
 
 @Component({
   selector: 'app-courses',
@@ -20,6 +21,8 @@ export class Courses {
 	constructor(private coursesService:CoursesService) {
 		this.courses = this.coursesService.list();
 	}
-	courses:Course[];
+		// The API call will return an Observable, but the mat-table knows how to handle and async it so we don't need to tell the table to
+		// async it and we also don't need to extract the info from the Observable using the subscribe method from rxjs
+	courses:Observable<Course[]>;
 	displayedColumns: string[] = ['name', 'category'];
 }
