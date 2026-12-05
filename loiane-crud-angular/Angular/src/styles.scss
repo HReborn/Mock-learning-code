@@ -55,6 +55,15 @@ html {
 		));
 }
 
+.toolby-centered {
+	justify-content: center,
+}
+
+mat-card {
+	margin: 1em;
+	padding: 1em;
+}
+
 body {
   // Set a default background, font and text colors for the application using
   // Angular Material's system-level CSS variables. Learn more about these
