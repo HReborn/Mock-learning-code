@@ -7,6 +7,8 @@ import { CoursesService } from '../services/courses-service';
 import { Course } from '../model/course';
 import { Observable } from 'rxjs';
 import {MatProgressSpinnerModule} from '@angular/material/progress-spinner';
+import { CategoryPipe } from '../../shared/pipes/category-pipe';
+import {MatIconModule} from '@angular/material/icon';
 
 @Component({
   selector: 'app-courses',
@@ -15,7 +17,9 @@ import {MatProgressSpinnerModule} from '@angular/material/progress-spinner';
 	MatCardModule,
 	MatToolbarModule,
 	MatProgressSpinnerModule,
-	AsyncPipe
+	AsyncPipe,
+	CategoryPipe,
+	MatIconModule
   ],
   templateUrl: './courses.html',
   styleUrl: './courses.scss',

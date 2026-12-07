@@ -10,7 +10,7 @@ import { MatDialog } from '@angular/material/dialog';
 })
 export class CoursesService {
 
-	private readonly API = 'coursess.json';
+	private readonly API = 'courses.json';
 	constructor(
 		private httpClient:HttpClient, 
 		private errorDialog:MatDialog
@@ -37,7 +37,7 @@ export class CoursesService {
 				// as i want to type the error because i know what type it will be because it's an http call, it is needed to return a new observable
 				return of([]);
 			}),
-			delay(10000)
+			delay(5000)
 		);
 	}
 	
