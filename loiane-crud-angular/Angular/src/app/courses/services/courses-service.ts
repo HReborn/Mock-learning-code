@@ -10,7 +10,7 @@ import { MatDialog } from '@angular/material/dialog';
 })
 export class CoursesService {
 
-	private readonly API = 'courses.json';
+	private readonly API = '/api/courses';
 	constructor(
 		private httpClient:HttpClient, 
 		private errorDialog:MatDialog
